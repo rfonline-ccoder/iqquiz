@@ -201,7 +201,7 @@ const SubmitQuestion = () => {
                   <SelectContent>
                     {regions.map((region) => (
                       <SelectItem key={region} value={region}>
-                        {t(`regions.${region}`)}
+                        {region}
                       </SelectItem>
                     ))}
                   </SelectContent>
