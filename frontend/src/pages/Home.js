@@ -139,7 +139,7 @@ const Home = () => {
                 <CardContent className="p-6 text-center">
                   <div className="space-y-2">
                     <MapPin className="mx-auto text-primary" size={24} />
-                    <h3 className="font-semibold text-sm">{t(`regions.${region}`)}</h3>
+                    <h3 className="font-semibold text-sm">{region}</h3>
                     {selectedRegion === region && (
                       <Badge variant="secondary" className="mt-2">
                         <Sparkles size={12} className="mr-1" />
