@@ -1,7 +1,6 @@
 import React from 'react';
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from './ui/dialog';
 import { Button } from './ui/button';
-import { useLanguage } from '../contexts/LanguageContext';
 
 const languages = [
   { code: 'en', name: 'English', flag: '🇺🇸' },
@@ -14,36 +13,35 @@ const languages = [
 ];
 
 const LanguageModal = ({ isOpen, onSelect, onClose }) => {
-  const { changeLanguage, t } = useLanguage();
-
   const handleLanguageSelect = (languageCode) => {
-    changeLanguage(languageCode);
+    localStorage.setItem('quiziq-language', languageCode);
     onSelect(languageCode);
+    window.location.reload(); // Перезагружаем страницу для применения языка
   };
 
   return (
     <Dialog open={isOpen} onOpenChange={onClose}>
-      <DialogContent className="sm:max-w-md">
+      <DialogContent className="sm:max-w-2xl">
         <DialogHeader>
-          <DialogTitle className="text-center text-2xl font-bold gradient-text">
-            {t('languageModal.title')}
+          <DialogTitle className="text-center text-3xl font-bold gradient-text mb-2">
+            Выберите язык / Choose Language
           </DialogTitle>
-          <p className="text-center text-muted-foreground mt-2">
-            {t('languageModal.subtitle')}
+          <p className="text-center text-muted-foreground">
+            Выберите предпочитаемый язык для начала работы
           </p>
         </DialogHeader>
         
-        <div className="grid grid-cols-2 gap-3 mt-6">
+        <div className="grid grid-cols-2 gap-4 mt-8 mb-4">
           {languages.map((lang) => (
             <Button
               key={lang.code}
               variant="outline"
               size="lg"
               onClick={() => handleLanguageSelect(lang.code)}
-              className="flex items-center space-x-3 h-14 hover:bg-primary/10 hover:border-primary transition-all duration-300"
+              className="flex items-center justify-start space-x-4 h-16 p-4 hover:bg-primary/10 hover:border-primary transition-all duration-300 text-left"
             >
-              <span className="text-2xl">{lang.flag}</span>
-              <span className="font-medium">{lang.name}</span>
+              <span className="text-3xl">{lang.flag}</span>
+              <span className="font-semibold text-lg">{lang.name}</span>
             </Button>
           ))}
         </div>
