@@ -158,7 +158,7 @@ const Home = () => {
                 <CardContent className="p-6">
                   <Target className="mx-auto text-primary mb-3" size={32} />
                   <h3 className="text-lg font-semibold mb-2">
-                    Выбран регион: {t(`regions.${selectedRegion}`)}
+                    Выбран регион: {selectedRegion}
                   </h3>
                   <p className="text-muted-foreground text-sm mb-4">
                     Исследуйте культуру и традиции этого уникального региона
