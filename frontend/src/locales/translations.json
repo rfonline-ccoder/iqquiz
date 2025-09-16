@@ -1,0 +1,758 @@
+{
+  "en": {
+    "common": {
+      "loading": "Loading...",
+      "submit": "Submit",
+      "cancel": "Cancel",
+      "save": "Save",
+      "edit": "Edit",
+      "delete": "Delete",
+      "confirm": "Confirm",
+      "back": "Back",
+      "next": "Next",
+      "home": "Home",
+      "about": "About",
+      "contact": "Contact"
+    },
+    "navigation": {
+      "home": "Home",
+      "submitQuestion": "Submit Question",
+      "about": "About"
+    },
+    "languageModal": {
+      "title": "Choose Your Language",
+      "subtitle": "Select your preferred language to get started"
+    },
+    "home": {
+      "title": "QuizIQ",
+      "subtitle": "Next Generation Learning Through Play",
+      "description": "Discover Slovenia through interactive quizzes, share knowledge across generations, and explore regional traditions.",
+      "features": {
+        "learning": {
+          "title": "Interactive Learning",
+          "description": "Engage with knowledge through gamified quizzes and interactive content"
+        },
+        "community": {
+          "title": "Community Knowledge",
+          "description": "Share experiences and learn from different generations"
+        },
+        "regions": {
+          "title": "Explore Regions",
+          "description": "Discover the rich traditions and culture of Slovenia's regions"
+        }
+      },
+      "regionsTitle": "Explore Slovenia's Regions",
+      "getStarted": "Get Started",
+      "learnMore": "Learn More"
+    },
+    "submitQuestion": {
+      "title": "Submit Your Question",
+      "subtitle": "Share your knowledge and contribute to our community quiz database",
+      "form": {
+        "firstName": "First Name",
+        "lastName": "Last Name",
+        "email": "Email",
+        "phone": "Phone Number",
+        "region": "Region",
+        "selectRegion": "Select a region",
+        "question": "Your Question",
+        "answerA": "Answer A",
+        "answerB": "Answer B",
+        "answerC": "Answer C",
+        "answerD": "Answer D",
+        "correctAnswer": "Correct Answer",
+        "questionPlaceholder": "Enter your quiz question here...",
+        "answerPlaceholder": "Enter answer option...",
+        "required": "This field is required"
+      },
+      "success": "Question submitted successfully!",
+      "error": "Error submitting question. Please try again."
+    },
+    "about": {
+      "title": "About QuizIQ",
+      "subtitle": "Connecting Generations Through Knowledge",
+      "mission": {
+        "title": "Our Mission",
+        "description": "QuizIQ is dedicated to promoting learning and knowledge exchange between generations while celebrating the rich cultural heritage of Slovenia's regions."
+      },
+      "vision": {
+        "title": "Our Vision",
+        "description": "We envision a platform where traditional knowledge meets modern learning methods, creating bridges between different generations and communities."
+      },
+      "values": {
+        "title": "Our Values",
+        "items": {
+          "education": "Education through engagement",
+          "community": "Community-driven content",
+          "heritage": "Cultural heritage preservation",
+          "innovation": "Innovative learning methods"
+        }
+      },
+      "business": {
+        "title": "Business Opportunities",
+        "description": "QuizIQ offers unique advertising opportunities for businesses to connect with engaged audiences through educational content and regional quiz sponsorships."
+      }
+    },
+    "regions": {
+      "Posavska": "Posavska",
+      "Savinjska": "Savinjska", 
+      "Gorenjska": "Gorenjska",
+      "Goriška": "Goriška",
+      "Obalno-kraška": "Obalno-kraška",
+      "Osrednjeslovenska": "Osrednjeslovenska",
+      "Primorsko-notranjska": "Primorsko-notranjska",
+      "Pomurska": "Pomurska",
+      "Podravska": "Podravska",
+      "Koroška": "Koroška",
+      "Zasavska": "Zasavska"
+    }
+  },
+  "de": {
+    "common": {
+      "loading": "Laden...",
+      "submit": "Senden",
+      "cancel": "Abbrechen",
+      "save": "Speichern",
+      "edit": "Bearbeiten",
+      "delete": "Löschen",
+      "confirm": "Bestätigen",
+      "back": "Zurück",
+      "next": "Weiter",
+      "home": "Startseite",
+      "about": "Über uns",
+      "contact": "Kontakt"
+    },
+    "navigation": {
+      "home": "Startseite",
+      "submitQuestion": "Frage einreichen",
+      "about": "Über uns"
+    },
+    "languageModal": {
+      "title": "Wählen Sie Ihre Sprache",
+      "subtitle": "Wählen Sie Ihre bevorzugte Sprache, um zu beginnen"
+    },
+    "home": {
+      "title": "QuizIQ",
+      "subtitle": "Lernen der nächsten Generation durch Spiel",
+      "description": "Entdecken Sie Slowenien durch interaktive Quiz, teilen Sie Wissen zwischen den Generationen und erkunden Sie regionale Traditionen.",
+      "features": {
+        "learning": {
+          "title": "Interaktives Lernen",
+          "description": "Beschäftigen Sie sich mit Wissen durch spielerische Quiz und interaktive Inhalte"
+        },
+        "community": {
+          "title": "Gemeinschaftswissen",
+          "description": "Teilen Sie Erfahrungen und lernen Sie von verschiedenen Generationen"
+        },
+        "regions": {
+          "title": "Regionen erkunden",
+          "description": "Entdecken Sie die reichen Traditionen und Kultur der slowenischen Regionen"
+        }
+      },
+      "regionsTitle": "Sloweniens Regionen erkunden",
+      "getStarted": "Loslegen",
+      "learnMore": "Mehr erfahren"
+    },
+    "submitQuestion": {
+      "title": "Ihre Frage einreichen",
+      "subtitle": "Teilen Sie Ihr Wissen und tragen Sie zu unserer Community-Quiz-Datenbank bei",
+      "form": {
+        "firstName": "Vorname",
+        "lastName": "Nachname",
+        "email": "E-Mail",
+        "phone": "Telefonnummer",
+        "region": "Region",
+        "selectRegion": "Region auswählen",
+        "question": "Ihre Frage",
+        "answerA": "Antwort A",
+        "answerB": "Antwort B",
+        "answerC": "Antwort C",
+        "answerD": "Antwort D",
+        "correctAnswer": "Richtige Antwort",
+        "questionPlaceholder": "Geben Sie hier Ihre Quiz-Frage ein...",
+        "answerPlaceholder": "Antwortmöglichkeit eingeben...",
+        "required": "Dieses Feld ist erforderlich"
+      },
+      "success": "Frage erfolgreich eingereicht!",
+      "error": "Fehler beim Einreichen der Frage. Bitte versuchen Sie es erneut."
+    },
+    "about": {
+      "title": "Über QuizIQ",
+      "subtitle": "Generationen durch Wissen verbinden",
+      "mission": {
+        "title": "Unsere Mission",
+        "description": "QuizIQ widmet sich der Förderung des Lernens und Wissensaustauschs zwischen den Generationen und feiert das reiche kulturelle Erbe der slowenischen Regionen."
+      },
+      "vision": {
+        "title": "Unsere Vision",
+        "description": "Wir stellen uns eine Plattform vor, auf der traditionelles Wissen auf moderne Lernmethoden trifft und Brücken zwischen verschiedenen Generationen und Gemeinschaften schlägt."
+      },
+      "values": {
+        "title": "Unsere Werte",
+        "items": {
+          "education": "Bildung durch Engagement",
+          "community": "Gemeinschaftsgetriebene Inhalte",
+          "heritage": "Erhaltung des kulturellen Erbes",
+          "innovation": "Innovative Lernmethoden"
+        }
+      },
+      "business": {
+        "title": "Geschäftsmöglichkeiten",
+        "description": "QuizIQ bietet einzigartige Werbemöglichkeiten für Unternehmen, um sich mit engagierten Zielgruppen durch Bildungsinhalte und regionale Quiz-Sponsorings zu verbinden."
+      }
+    },
+    "regions": {
+      "Posavska": "Posavska",
+      "Savinjska": "Savinjska", 
+      "Gorenjska": "Gorenjska",
+      "Goriška": "Goriška",
+      "Obalno-kraška": "Obalno-kraška",
+      "Osrednjeslovenska": "Osrednjeslovenska",
+      "Primorsko-notranjska": "Primorsko-notranjska",
+      "Pomurska": "Pomurska",
+      "Podravska": "Podravska",
+      "Koroška": "Koroška",
+      "Zasavska": "Zasavska"
+    }
+  },
+  "ru": {
+    "common": {
+      "loading": "Загрузка...",
+      "submit": "Отправить",
+      "cancel": "Отмена",
+      "save": "Сохранить",
+      "edit": "Редактировать",
+      "delete": "Удалить",
+      "confirm": "Подтвердить",
+      "back": "Назад",
+      "next": "Далее",
+      "home": "Главная",
+      "about": "О нас",
+      "contact": "Контакты"
+    },
+    "navigation": {
+      "home": "Главная",
+      "submitQuestion": "Предложить вопрос",
+      "about": "О проекте"
+    },
+    "languageModal": {
+      "title": "Выберите язык",
+      "subtitle": "Выберите предпочитаемый язык для начала работы"
+    },
+    "home": {
+      "title": "QuizIQ",
+      "subtitle": "Обучение нового поколения через игру",
+      "description": "Откройте для себя Словению через интерактивные викторины, делитесь знаниями между поколениями и изучайте региональные традиции.",
+      "features": {
+        "learning": {
+          "title": "Интерактивное обучение",
+          "description": "Изучайте знания через игровые викторины и интерактивный контент"
+        },
+        "community": {
+          "title": "Знания сообщества",
+          "description": "Делитесь опытом и учитесь у разных поколений"
+        },
+        "regions": {
+          "title": "Исследуйте регионы",
+          "description": "Откройте богатые традиции и культуру регионов Словении"
+        }
+      },
+      "regionsTitle": "Исследуйте регионы Словении",
+      "getStarted": "Начать",
+      "learnMore": "Узнать больше"
+    },
+    "submitQuestion": {
+      "title": "Предложить вопрос",
+      "subtitle": "Поделитесь своими знаниями и внесите вклад в базу викторин нашего сообщества",
+      "form": {
+        "firstName": "Имя",
+        "lastName": "Фамилия",
+        "email": "Email",
+        "phone": "Номер телефона",
+        "region": "Регион",
+        "selectRegion": "Выберите регион",
+        "question": "Ваш вопрос",
+        "answerA": "Ответ A",
+        "answerB": "Ответ B",
+        "answerC": "Ответ C",
+        "answerD": "Ответ D",
+        "correctAnswer": "Правильный ответ",
+        "questionPlaceholder": "Введите здесь ваш вопрос для викторины...",
+        "answerPlaceholder": "Введите вариант ответа...",
+        "required": "Это поле обязательно"
+      },
+      "success": "Вопрос успешно отправлен!",
+      "error": "Ошибка при отправке вопроса. Пожалуйста, попробуйте снова."
+    },
+    "about": {
+      "title": "О QuizIQ",
+      "subtitle": "Объединяем поколения через знания",
+      "mission": {
+        "title": "Наша миссия",
+        "description": "QuizIQ посвящен продвижению обучения и обмена знаниями между поколениями, празднуя богатое культурное наследие регионов Словении."
+      },
+      "vision": {
+        "title": "Наше видение",
+        "description": "Мы представляем платформу, где традиционные знания встречаются с современными методами обучения, создавая мосты между разными поколениями и сообществами."
+      },
+      "values": {
+        "title": "Наши ценности",
+        "items": {
+          "education": "Образование через вовлечение",
+          "community": "Контент, создаваемый сообществом",
+          "heritage": "Сохранение культурного наследия",
+          "innovation": "Инновационные методы обучения"
+        }
+      },
+      "business": {
+        "title": "Бизнес-возможности",
+        "description": "QuizIQ предлагает уникальные рекламные возможности для бизнеса для связи с заинтересованной аудitorией через образовательный контент и спонсорство региональных викторин."
+      }
+    },
+    "regions": {
+      "Posavska": "Посавска",
+      "Savinjska": "Савиньска", 
+      "Gorenjska": "Гореньска",
+      "Goriška": "Горишка",
+      "Obalno-kraška": "Обально-крашка",
+      "Osrednjeslovenska": "Осредньесловенска",
+      "Primorsko-notranjska": "Приморско-нотраньска",
+      "Pomurska": "Помурска",
+      "Podravska": "Подравска",
+      "Koroška": "Корошка",
+      "Zasavska": "Засавска"
+    }
+  },
+  "sl": {
+    "common": {
+      "loading": "Nalaganje...",
+      "submit": "Pošlji",
+      "cancel": "Prekliči",
+      "save": "Shrani",
+      "edit": "Uredi",
+      "delete": "Izbriši",
+      "confirm": "Potrdi",
+      "back": "Nazaj",
+      "next": "Naprej",
+      "home": "Domov",
+      "about": "O nas",
+      "contact": "Stik"
+    },
+    "navigation": {
+      "home": "Domov",
+      "submitQuestion": "Predloži vprašanje",
+      "about": "O projektu"
+    },
+    "languageModal": {
+      "title": "Izberite jezik",
+      "subtitle": "Izberite želeni jezik za začetek"
+    },
+    "home": {
+      "title": "QuizIQ",
+      "subtitle": "Učenje nove generacije skozi igro",
+      "description": "Odkrijte Slovenijo skozi interaktivne kvize, delite znanje med generacijami in raziskujte regionalne tradicije.",
+      "features": {
+        "learning": {
+          "title": "Interaktivno učenje",
+          "description": "Spoznavajte znanje skozi igralne kvize in interaktivne vsebine"
+        },
+        "community": {
+          "title": "Skupnostno znanje",
+          "description": "Delite izkušnje in se učite od različnih generacij"
+        },
+        "regions": {
+          "title": "Raziskujte regije",
+          "description": "Odkrijte bogate tradicije in kulturo slovenskih regij"
+        }
+      },
+      "regionsTitle": "Raziskujte slovenske regije",
+      "getStarted": "Začni",
+      "learnMore": "Več"
+    },
+    "submitQuestion": {
+      "title": "Predloži vprašanje",
+      "subtitle": "Delite svoje znanje in prispevajte k naši skupnostni bazi kvizov",
+      "form": {
+        "firstName": "Ime",
+        "lastName": "Priimek",
+        "email": "E-pošta",
+        "phone": "Telefonska številka",
+        "region": "Regija",
+        "selectRegion": "Izberite regijo",
+        "question": "Vaše vprašanje",
+        "answerA": "Odgovor A",
+        "answerB": "Odgovor B",
+        "answerC": "Odgovor C",
+        "answerD": "Odgovor D",
+        "correctAnswer": "Pravilen odgovor",
+        "questionPlaceholder": "Vnesite svoje kviz vprašanje tukaj...",
+        "answerPlaceholder": "Vnesite možnost odgovora...",
+        "required": "To polje je obvezno"
+      },
+      "success": "Vprašanje uspešno poslano!",
+      "error": "Napaka pri pošiljanju vprašanja. Poskusite znova."
+    },
+    "about": {
+      "title": "O QuizIQ",
+      "subtitle": "Povezovanje generacij skozi znanje",
+      "mission": {
+        "title": "Naša misija",
+        "description": "QuizIQ se posveča spodbujanju učenja in izmenjave znanja med generacijami ter slavju bogate kulturne dediščine slovenskih regij."
+      },
+      "vision": {
+        "title": "Naša vizija",
+        "description": "Predstavljamo si platformo, kjer se tradicionalno znanje sreča s sodobnimi metodami učenja in ustvarja mostove med različnimi generacijami in skupnostmi."
+      },
+      "values": {
+        "title": "Naše vrednote",
+        "items": {
+          "education": "Izobraževanje skozi vključevanje",
+          "community": "Vsebine, ki jih ustvarja skupnost",
+          "heritage": "Ohranjanje kulturne dediščine",
+          "innovation": "Inovativne metode učenja"
+        }
+      },
+      "business": {
+        "title": "Poslovne priložnosti",
+        "description": "QuizIQ ponuja edinstvene oglaševalske priložnosti za podjetja za povezovanje z angažiranim občinstvom skozi izobraževalne vsebine in sponzorstvo regionalnih kvizov."
+      }
+    },
+    "regions": {
+      "Posavska": "Posavska",
+      "Savinjska": "Savinjska", 
+      "Gorenjska": "Gorenjska",
+      "Goriška": "Goriška",
+      "Obalno-kraška": "Obalno-kraška",
+      "Osrednjeslovenska": "Osrednjeslovenska",
+      "Primorsko-notranjska": "Primorsko-notranjska",
+      "Pomurska": "Pomurska",
+      "Podravska": "Podravska",
+      "Koroška": "Koroška",
+      "Zasavska": "Zasavska"
+    }
+  },
+  "it": {
+    "common": {
+      "loading": "Caricamento...",
+      "submit": "Invia",
+      "cancel": "Annulla",
+      "save": "Salva",
+      "edit": "Modifica",
+      "delete": "Elimina",
+      "confirm": "Conferma",
+      "back": "Indietro",
+      "next": "Avanti",
+      "home": "Home",
+      "about": "Chi siamo",
+      "contact": "Contatti"
+    },
+    "navigation": {
+      "home": "Home",
+      "submitQuestion": "Invia Domanda",
+      "about": "Chi siamo"
+    },
+    "languageModal": {
+      "title": "Scegli la tua lingua",
+      "subtitle": "Seleziona la lingua preferita per iniziare"
+    },
+    "home": {
+      "title": "QuizIQ",
+      "subtitle": "Apprendimento di nuova generazione attraverso il gioco",
+      "description": "Scopri la Slovenia attraverso quiz interattivi, condividi conoscenze tra generazioni ed esplora le tradizioni regionali.",
+      "features": {
+        "learning": {
+          "title": "Apprendimento interattivo",
+          "description": "Impegnati con la conoscenza attraverso quiz gamificati e contenuti interattivi"
+        },
+        "community": {
+          "title": "Conoscenza della comunità",
+          "description": "Condividi esperienze e impara da diverse generazioni"
+        },
+        "regions": {
+          "title": "Esplora le regioni",
+          "description": "Scopri le ricche tradizioni e cultura delle regioni slovene"
+        }
+      },
+      "regionsTitle": "Esplora le regioni della Slovenia",
+      "getStarted": "Inizia",
+      "learnMore": "Scopri di più"
+    },
+    "submitQuestion": {
+      "title": "Invia la tua domanda",
+      "subtitle": "Condividi le tue conoscenze e contribuisci al nostro database di quiz della comunità",
+      "form": {
+        "firstName": "Nome",
+        "lastName": "Cognome",
+        "email": "Email",
+        "phone": "Numero di telefono",
+        "region": "Regione",
+        "selectRegion": "Seleziona una regione",
+        "question": "La tua domanda",
+        "answerA": "Risposta A",
+        "answerB": "Risposta B",
+        "answerC": "Risposta C",
+        "answerD": "Risposta D",
+        "correctAnswer": "Risposta corretta",
+        "questionPlaceholder": "Inserisci qui la tua domanda del quiz...",
+        "answerPlaceholder": "Inserisci opzione di risposta...",
+        "required": "Questo campo è obbligatorio"
+      },
+      "success": "Domanda inviata con successo!",
+      "error": "Errore nell'invio della domanda. Riprova."
+    },
+    "about": {
+      "title": "Chi è QuizIQ",
+      "subtitle": "Connettere le generazioni attraverso la conoscenza",
+      "mission": {
+        "title": "La nostra missione",
+        "description": "QuizIQ si dedica alla promozione dell'apprendimento e dello scambio di conoscenze tra generazioni celebrando il ricco patrimonio culturale delle regioni slovene."
+      },
+      "vision": {
+        "title": "La nostra visione",
+        "description": "Immaginiamo una piattaforma dove la conoscenza tradizionale incontra i moderni metodi di apprendimento, creando ponti tra diverse generazioni e comunità."
+      },
+      "values": {
+        "title": "I nostri valori",
+        "items": {
+          "education": "Educazione attraverso il coinvolgimento",
+          "community": "Contenuti guidati dalla comunità",
+          "heritage": "Preservazione del patrimonio culturale",
+          "innovation": "Metodi di apprendimento innovativi"
+        }
+      },
+      "business": {
+        "title": "Opportunità di business",
+        "description": "QuizIQ offre opportunità pubblicitarie uniche per le aziende per connettersi con il pubblico coinvolto attraverso contenuti educativi e sponsorizzazioni di quiz regionali."
+      }
+    },
+    "regions": {
+      "Posavska": "Posavska",
+      "Savinjska": "Savinjska", 
+      "Gorenjska": "Gorenjska",
+      "Goriška": "Goriška",
+      "Obalno-kraška": "Obalno-kraška",
+      "Osrednjeslovenska": "Osrednjeslovenska",
+      "Primorsko-notranjska": "Primorsko-notranjska",
+      "Pomurska": "Pomurska",
+      "Podravska": "Podravska",
+      "Koroška": "Koroška",
+      "Zasavska": "Zasavska"
+    }
+  },
+  "uk": {
+    "common": {
+      "loading": "Завантаження...",
+      "submit": "Надіслати",
+      "cancel": "Скасувати",
+      "save": "Зберегти",
+      "edit": "Редагувати",
+      "delete": "Видалити",
+      "confirm": "Підтвердити",
+      "back": "Назад",
+      "next": "Далі",
+      "home": "Головна",
+      "about": "Про нас",
+      "contact": "Контакти"
+    },
+    "navigation": {
+      "home": "Головна",
+      "submitQuestion": "Запропонувати питання",
+      "about": "Про проект"
+    },
+    "languageModal": {
+      "title": "Оберіть мову",
+      "subtitle": "Виберіть бажану мову для початку роботи"
+    },
+    "home": {
+      "title": "QuizIQ",
+      "subtitle": "Навчання нового покоління через гру",
+      "description": "Відкрийте для себе Словенію через інтерактивні вікторини, діліться знаннями між поколіннями та вивчайте регіональні традиції.",
+      "features": {
+        "learning": {
+          "title": "Інтерактивне навчання",
+          "description": "Займайтеся знаннями через ігрові вікторини та інтерактивний контент"
+        },
+        "community": {
+          "title": "Знання спільноти",
+          "description": "Діліться досвідом та вчіться у різних поколінь"
+        },
+        "regions": {
+          "title": "Досліджуйте регіони",
+          "description": "Відкрийте багаті традиції та культуру регіонів Словенії"
+        }
+      },
+      "regionsTitle": "Досліджуйте регіони Словенії",
+      "getStarted": "Почати",
+      "learnMore": "Дізнатися більше"
+    },
+    "submitQuestion": {
+      "title": "Запропонувати питання",
+      "subtitle": "Поділіться своїми знаннями та внесіть вклад у базу вікторин нашої спільноти",
+      "form": {
+        "firstName": "Ім'я",
+        "lastName": "Прізвище",
+        "email": "Email",
+        "phone": "Номер телефону",
+        "region": "Регіон",
+        "selectRegion": "Виберіть регіон",
+        "question": "Ваше питання",
+        "answerA": "Відповідь A",
+        "answerB": "Відповідь B",
+        "answerC": "Відповідь C",
+        "answerD": "Відповідь D",
+        "correctAnswer": "Правильна відповідь",
+        "questionPlaceholder": "Введіть тут ваше питання для вікторини...",
+        "answerPlaceholder": "Введіть варіант відповіді...",
+        "required": "Це поле обов'язкове"
+      },
+      "success": "Питання успішно надіслано!",
+      "error": "Помилка при надсиланні питання. Будь ласка, спробуйте знову."
+    },
+    "about": {
+      "title": "Про QuizIQ",
+      "subtitle": "Об'єднуємо покоління через знання",
+      "mission": {
+        "title": "Наша місія",
+        "description": "QuizIQ присвячений просуванню навчання та обміну знаннями між поколіннями, святкуючи багату культурну спадщину регіонів Словенії."
+      },
+      "vision": {
+        "title": "Наше бачення",
+        "description": "Ми уявляємо платформу, де традиційні знання зустрічаються з сучасними методами навчання, створюючи мости між різними поколіннями та спільнотами."
+      },
+      "values": {
+        "title": "Наші цінності",
+        "items": {
+          "education": "Освіта через залучення",
+          "community": "Контент, створюваний спільнотою",
+          "heritage": "Збереження культурної спадщини",
+          "innovation": "Інноваційні методи навчання"
+        }
+      },
+      "business": {
+        "title": "Бізнес-можливості",
+        "description": "QuizIQ пропонує унікальні рекламні можливості для бізнесу для зв'язку із залученою аудиторією через освітній контент та спонсорство регіональних вікторин."
+      }
+    },
+    "regions": {
+      "Posavska": "Посавська",
+      "Savinjska": "Савиньська", 
+      "Gorenjska": "Гореньська",
+      "Goriška": "Горішка",
+      "Obalno-kraška": "Обально-крашка",
+      "Osrednjeslovenska": "Осредньесловенська",
+      "Primorsko-notranjska": "Приморсько-нотраньська",
+      "Pomurska": "Помурська",
+      "Podravska": "Подравська",
+      "Koroška": "Корошка",
+      "Zasavska": "Засавська"
+    }
+  },
+  "fr": {
+    "common": {
+      "loading": "Chargement...",
+      "submit": "Soumettre",
+      "cancel": "Annuler",
+      "save": "Sauvegarder",
+      "edit": "Modifier",
+      "delete": "Supprimer",
+      "confirm": "Confirmer",
+      "back": "Retour",
+      "next": "Suivant",
+      "home": "Accueil",
+      "about": "À propos",
+      "contact": "Contact"
+    },
+    "navigation": {
+      "home": "Accueil",
+      "submitQuestion": "Soumettre une question",
+      "about": "À propos"
+    },
+    "languageModal": {
+      "title": "Choisissez votre langue",
+      "subtitle": "Sélectionnez votre langue préférée pour commencer"
+    },
+    "home": {
+      "title": "QuizIQ",
+      "subtitle": "Apprentissage de nouvelle génération par le jeu",
+      "description": "Découvrez la Slovénie à travers des quiz interactifs, partagez des connaissances entre générations et explorez les traditions régionales.",
+      "features": {
+        "learning": {
+          "title": "Apprentissage interactif",
+          "description": "Engagez-vous avec la connaissance à travers des quiz gamifiés et du contenu interactif"
+        },
+        "community": {
+          "title": "Connaissances communautaires",
+          "description": "Partagez des expériences et apprenez de différentes générations"
+        },
+        "regions": {
+          "title": "Explorez les régions",
+          "description": "Découvrez les riches traditions et la culture des régions slovènes"
+        }
+      },
+      "regionsTitle": "Explorez les régions de Slovénie",
+      "getStarted": "Commencer",
+      "learnMore": "En savoir plus"
+    },
+    "submitQuestion": {
+      "title": "Soumettez votre question",
+      "subtitle": "Partagez vos connaissances et contribuez à notre base de données de quiz communautaire",
+      "form": {
+        "firstName": "Prénom",
+        "lastName": "Nom",
+        "email": "Email",
+        "phone": "Numéro de téléphone",
+        "region": "Région",
+        "selectRegion": "Sélectionnez une région",
+        "question": "Votre question",
+        "answerA": "Réponse A",
+        "answerB": "Réponse B",
+        "answerC": "Réponse C",
+        "answerD": "Réponse D",
+        "correctAnswer": "Bonne réponse",
+        "questionPlaceholder": "Entrez votre question de quiz ici...",
+        "answerPlaceholder": "Entrez l'option de réponse...",
+        "required": "Ce champ est requis"
+      },
+      "success": "Question soumise avec succès!",
+      "error": "Erreur lors de la soumission de la question. Veuillez réessayer."
+    },
+    "about": {
+      "title": "À propos de QuizIQ",
+      "subtitle": "Connecter les générations à travers la connaissance",
+      "mission": {
+        "title": "Notre mission",
+        "description": "QuizIQ se consacre à promouvoir l'apprentissage et l'échange de connaissances entre générations tout en célébrant le riche patrimoine culturel des régions slovènes."
+      },
+      "vision": {
+        "title": "Notre vision",
+        "description": "Nous envisageons une plateforme où les connaissances traditionnelles rencontrent les méthodes d'apprentissage modernes, créant des ponts entre différentes générations et communautés."
+      },
+      "values": {
+        "title": "Nos valeurs",
+        "items": {
+          "education": "Éducation par engagement",
+          "community": "Contenu piloté par la communauté",
+          "heritage": "Préservation du patrimoine culturel",
+          "innovation": "Méthodes d'apprentissage innovantes"
+        }
+      },
+      "business": {
+        "title": "Opportunités commerciales",
+        "description": "QuizIQ offre des opportunités publicitaires uniques pour les entreprises de se connecter avec des audiences engagées à travers du contenu éducatif et des parrainages de quiz régionaux."
+      }
+    },
+    "regions": {
+      "Posavska": "Posavska",
+      "Savinjska": "Savinjska", 
+      "Gorenjska": "Gorenjska",
+      "Goriška": "Goriška",
+      "Obalno-kraška": "Obalno-kraška",
+      "Osrednjeslovenska": "Osrednjeslovenska",
+      "Primorsko-notranjska": "Primorsko-notranjska",
+      "Pomurska": "Pomurska",
+      "Podravska": "Podravska",
+      "Koroška": "Koroška",
+      "Zasavska": "Zasavska"
+    }
+  }
+}
