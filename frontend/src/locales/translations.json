@@ -92,19 +92,6 @@
         "title": "Business Opportunities",
         "description": "QuizIQ offers unique advertising opportunities for businesses to connect with engaged audiences through educational content and regional quiz sponsorships."
       }
-    },
-    "regions": {
-      "Posavska": "Posavska",
-      "Savinjska": "Savinjska", 
-      "Gorenjska": "Gorenjska",
-      "Goriška": "Goriška",
-      "Obalno-kraška": "Obalno-kraška",
-      "Osrednjeslovenska": "Osrednjeslovenska",
-      "Primorsko-notranjska": "Primorsko-notranjska",
-      "Pomurska": "Pomurska",
-      "Podravska": "Podravska",
-      "Koroška": "Koroška",
-      "Zasavska": "Zasavska"
     }
   },
   "de": {
