@@ -662,19 +662,6 @@
         "title": "Opportunités commerciales",
         "description": "QuizIQ offre des opportunités publicitaires uniques pour les entreprises de se connecter avec des audiences engagées à travers du contenu éducatif et des parrainages de quiz régionaux."
       }
-    },
-    "regions": {
-      "Posavska": "Posavska",
-      "Savinjska": "Savinjska", 
-      "Gorenjska": "Gorenjska",
-      "Goriška": "Goriška",
-      "Obalno-kraška": "Obalno-kraška",
-      "Osrednjeslovenska": "Osrednjeslovenska",
-      "Primorsko-notranjska": "Primorsko-notranjska",
-      "Pomurska": "Pomurska",
-      "Podravska": "Podravska",
-      "Koroška": "Koroška",
-      "Zasavska": "Zasavska"
     }
   }
 }
