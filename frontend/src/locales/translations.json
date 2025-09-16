@@ -187,19 +187,6 @@
         "title": "Geschäftsmöglichkeiten",
         "description": "QuizIQ bietet einzigartige Werbemöglichkeiten für Unternehmen, um sich mit engagierten Zielgruppen durch Bildungsinhalte und regionale Quiz-Sponsorings zu verbinden."
       }
-    },
-    "regions": {
-      "Posavska": "Posavska",
-      "Savinjska": "Savinjska", 
-      "Gorenjska": "Gorenjska",
-      "Goriška": "Goriška",
-      "Obalno-kraška": "Obalno-kraška",
-      "Osrednjeslovenska": "Osrednjeslovenska",
-      "Primorsko-notranjska": "Primorsko-notranjska",
-      "Pomurska": "Pomurska",
-      "Podravska": "Podravska",
-      "Koroška": "Koroška",
-      "Zasavska": "Zasavska"
     }
   },
   "ru": {
